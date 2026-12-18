@@ -1,0 +1,17 @@
+{
+  "name": "mob-bluetooth-ble-device-sync",
+  "displayName": "Bluetooth Low Energy (BLE) Scanning, GATT Pairing, and Packet Sync (Quét Bluetooth Low Energy (BLE), Ghép nối GATT và Đồng bộ Gói tin)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-bluetooth-ble-device-sync",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Bluetooth Low Energy (BLE) Scanning, GATT Pairing, and Packet Sync | Quét Bluetooth Low Energy (BLE), Ghép nối GATT và Đồng bộ Gói tin - Xây dựng luồng tìm kiếm Bluetooth Low Energy",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-bluetooth-ble-device-sync (Quét Bluetooth Low Energy (BLE), Ghép nối GATT và Đồng bộ Gói tin) to my current task",
+    "Validate inputs and checklist for mob-bluetooth-ble-device-sync"
+  ]
+}
